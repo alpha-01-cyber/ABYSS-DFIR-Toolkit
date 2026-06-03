@@ -1,0 +1,50 @@
+# ==========================================
+# Python Caches & Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# ==========================================
+# IDE & OS Specific Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Databases & Temp Staging
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+temp/
+tmp/
+*.tmp
+*.temp
+*.log
+.metadata_signature.bin
+
+# ==========================================
+# ABYSS Forensic Case Data (The Smart Way)
+# ==========================================
+# Ignore all generated case folders and logs inside reports
+reports/*
+
+# BUT do not ignore the .gitkeep file, allowing the empty 'reports' 
+# directory structure to be safely pushed to GitHub
+!reports/.gitkeep
+
+# Exclude specific external screenshot/dump directories if they exist
+screenshots/
+reports_temp/
